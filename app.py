@@ -8,7 +8,7 @@ st.title("💊 Drug Demand Classification Dashboard")
 st.caption("Pharmacy sales data analysis and machine-learning classification")
 st.info("This model classifies a transaction as Low, Medium or High Demand. It does not forecast future demand.")
 
-FOLDER = "/content/drive/MyDrive/Drug_Demand_Prediction"
+FOLDER =  os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(FOLDER, "sales_cleaned.csv.gz")
 MODEL_PATH = os.path.join(FOLDER, "drug_demand_model.pkl")
 
